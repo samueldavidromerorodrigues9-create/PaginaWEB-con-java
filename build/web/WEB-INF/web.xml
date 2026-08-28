@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="6.1" xmlns="https://jakarta.ee/xml/ns/jakartaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_1.xsd">
+    <servlet>
+        <servlet-name>Conexion</servlet-name>
+        <servlet-class>Recurso.Conexion</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>ValidarAcceso</servlet-name>
+        <servlet-class>Controladores.ValidarAcceso</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>RegistrosControler</servlet-name>
+        <servlet-class>Controladores.RegistrosControler</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>RecuperarPasswordController</servlet-name>
+        <servlet-class>Controladores.RecuperarPasswordController</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ValidarAcceso</servlet-name>
+        <url-pattern>/ValidarAcceso</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>RegistrosControler</servlet-name>
+        <url-pattern>/RegistrosControler</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>RecuperarPasswordController</servlet-name>
+        <url-pattern>/RecuperarPasswordController</url-pattern>
+    </servlet-mapping>
+</web-app>
